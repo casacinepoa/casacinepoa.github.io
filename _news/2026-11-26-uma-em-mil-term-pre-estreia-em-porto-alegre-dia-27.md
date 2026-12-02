@@ -2,7 +2,7 @@
 layout: post
 title: UMA EM MIL tem pré-estreia em Porto Alegre dia 27
 image: /uploads/tiago-jonatas.jpg
-date: 2026-11-26 16:00:00
+date: 2026-11-25 16:00:00
 ---
 *\[Os irmãos Tiago Rubert e Jonatas Rubert escreveram e dirigiram o documentário "Uma em Mil" (2025). Foto Lucélis Bertoletti / Divulgação]*
 
