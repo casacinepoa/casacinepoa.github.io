@@ -2,7 +2,7 @@
 layout: post
 title: ÂNGELO ANDA SUMIDO nos 40 anos do Iecine dia 1º
 image: /uploads/angelo04.jpg
-date: 2026-11-27 00:02:00
+date: 2026-11-26 16:00:00
 ---
 *\[Antônio Carlos Falcão e Sérgio Lulkin em ÂNGELO ANDA SUMIDO]*
 
