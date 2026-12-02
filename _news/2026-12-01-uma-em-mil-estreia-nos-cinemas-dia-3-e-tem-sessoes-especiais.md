@@ -1,6 +1,7 @@
 ---
 layout: post
-title: UMA EM MIL estreia nos cinemas dia 3 e tem sessoes especiais
+title: UMA EM MIL estreia nos cinemas dia 3 e tem sessões especiais
+image: /uploads/uma-em-mil-cleber.jpg
 date: 2026-12-01 16:00:00
 ---
 **DOCUMENTÁRIO "UMA EM MIL", DOS IRMÃOS GUAIBENSES JONATAS E TIAGO RUBERT, ESTREIA NOS CINEMAS NESTA QUINTA**\
