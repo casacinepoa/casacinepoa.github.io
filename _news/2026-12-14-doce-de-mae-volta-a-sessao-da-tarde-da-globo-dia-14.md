@@ -10,6 +10,8 @@ date: 2026-12-14 07:00:00
 por Ana Clara Brant\
 [O Tempo (Belo Horizonte), 14/12/2026 | 07:00](https://www.otempo.com.br/entretenimento/2026/12/14/sessao-da-tarde-da-semana-14-12-a-18-12-veja-os-filmes-que-a-globo-vai-exibir.amp)
 
+
+
 / Clima natalino e de férias invade a faixa vespertina nesta reta final do ano
 
 A Globo divulgou os filmes que serão exibidos na Sessão da Tarde desta semana de 14/12 a 18/12. Já em clima de férias e de festas, a programação da faixa vespertina apresenta filmes para embarcar nesta atmosfera.
