@@ -1,6 +1,6 @@
 ---
 layout: post
-title: DOCE DE MAE volta a Sessao da Tarde da Globo dia 14
+title: DOCE DE MÃE volta à Sessão da Tarde da Globo dia 14
 image: /uploads/ddm-familia.jpg
 date: 2026-12-14 07:00:00
 ---
