@@ -1,11 +1,9 @@
 ---
 layout: post
 title: Curtas da Casa de Cinema no Espaço Petrobras de 27 a 30
-image: ""
+image: /uploads/curta-as-6.jpg
 date: 2026-12-25 19:34:00
 ---
-
-![](/uploads/curta-as-6.jpg)
 
 O programa "Curta às seis", do Espaço Petrobras de Cinema, em São Paulo, apresenta esta semana uma mostra de 5 curtas históricos da Casa de Cinema de Porto Alegre. Serão exibidos os filmes 3 MINUTOS, BARBOSA, DONA CRISTINA PERDEU A MEMÓRIA, O SANDUÍCHE e ILHA DAS FLORES.
 
