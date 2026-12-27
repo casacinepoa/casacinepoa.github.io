@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Curtas da Casa de Cinema no Espaco Petrobras de 27 a 30
+title: Curtas da Casa de Cinema no Espaço Petrobras de 27 a 30
 image: ""
 date: 2026-12-25 19:34:00
 ---
